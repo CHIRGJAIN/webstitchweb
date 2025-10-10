@@ -76,7 +76,7 @@ export const OrganizationSchema: React.FC<OrganizationSchemaProps> = ({
     addressCountry: 'IN'
   },
   contactPoint = {
-    telephone: '+91-9899721172',
+    telephone: '+91-8006464222',
     email: 'info@webstitch.org',
     contactType: 'Customer Service'
   },

@@ -37,10 +37,10 @@ const contactMethods = [
   {
     icon: Phone,
     title: 'Phone',
-    value: '9899721172',
+    value: '8006464222',
     description: 'Mon-Fri 9AM-6PM IST',
     color: 'from-green-500 to-blue-500',
-    action: 'tel:9899721172'
+    action: 'tel:8006464222'
   },
   {
     icon: Mail,
@@ -519,12 +519,12 @@ export const ModernContact: React.FC = () => {
                 For urgent matters or quick questions, call us directly:
               </p>
               <motion.a
-                href="tel:9899721172"
+                href="tel:8006464222"
                 className="inline-flex items-center text-2xl font-bold hover:underline"
                 whileHover={{ scale: 1.05 }}
               >
                 <Phone className="w-6 h-6 mr-3" />
-                9899721172
+                8006464222
               </motion.a>
             </motion.div>
           </div>

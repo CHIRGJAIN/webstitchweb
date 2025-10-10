@@ -156,11 +156,11 @@ export const ConversionOptimizedCTA: React.FC<CTAProps> = ({
               whileTap={{ scale: 0.95 }}
             >
               <a
-                href="tel:9899721172"
+                href="tel:8006464222"
                 className="group flex items-center px-8 py-4 border-2 border-white/30 text-white backdrop-blur-sm rounded-2xl font-semibold text-lg hover:bg-white/10 transition-all"
               >
                 <Phone className="mr-2 w-5 h-5" />
-                Call Now: 9899721172
+                Call Now: 8006464222
               </a>
             </motion.div>
           </motion.div>
