@@ -126,7 +126,7 @@ This proposal includes:
 Proposal valid for 30 days from generation date.
 
 Contact Information:
-Email: webstitchh@gmail.com
+Email: info@webstitch.org
 Phone: +91-9899721172
 Website: https://webstitch.in
 Company: WebStitch - powered by Trinix Pvt Ltd

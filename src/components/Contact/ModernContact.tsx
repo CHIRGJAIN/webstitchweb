@@ -45,10 +45,10 @@ const contactMethods = [
   {
     icon: Mail,
     title: 'Email',
-    value: 'webstitchh@gmail.com',
+    value: 'info@webstitch.org',
     description: 'We reply within 24 hours',
     color: 'from-blue-500 to-purple-500',
-    action: 'mailto:webstitchh@gmail.com'
+    action: 'mailto:info@webstitch.org'
   },
   {
     icon: MapPin,

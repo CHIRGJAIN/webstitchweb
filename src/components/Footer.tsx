@@ -96,8 +96,8 @@ export const Footer: React.FC = () => {
               </div>
               <div className="flex items-center text-gray-400">
                 <Mail className="w-5 h-5 mr-3 text-blue-400" />
-                <a href="mailto:webstitchh@gmail.com" className="hover:text-white transition-colors">
-                  webstitchh@gmail.com
+                <a href="mailto:info@webstitch.org" className="hover:text-white transition-colors">
+                  info@webstitch.org
                 </a>
               </div>
             </div>

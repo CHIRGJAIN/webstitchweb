@@ -77,7 +77,7 @@ export const OrganizationSchema: React.FC<OrganizationSchemaProps> = ({
   },
   contactPoint = {
     telephone: '+91-9899721172',
-    email: 'webstitchh@gmail.com',
+    email: 'info@webstitch.org',
     contactType: 'Customer Service'
   },
   sameAs = [
@@ -125,7 +125,7 @@ export const LocalBusinessSchema: React.FC = () => {
     description: 'Leading-edge web & app development company in Greater Noida powered by Trinix Pvt Ltd',
     url: 'https://webstitch.in',
     telephone: '+91-9876543210',
-    email: 'webstitchh@gmail.com',
+    email: 'info@webstitch.org',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Greater Noida',
